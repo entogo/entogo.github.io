@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://entogo.github.io/file-check-workshop/sitemap.xml
